@@ -1,0 +1,1 @@
+{"name":"imopro","version":"1.0.0","main":"chat.js","scripts":{"start":"node chat.js"},"dependencies":{"ws":"^8.18.0"}}
